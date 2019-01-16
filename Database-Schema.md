@@ -17,7 +17,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `project`            | string    | not null, indexed              |
+| `project`            | string    | not null, indexed, unique      |
 | `description`        | string    | not null                       |
 | `category`           | string    | not null                       |
 | `location`           | string    | not null                       |
@@ -28,15 +28,15 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ index on project
-+ `user_id` references `users`
++ index on `project, unique: true`
 + index on `user_id`
++ `user_id` references `users`
 
 ## `payment_info`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `cc_num`             | integer   | not null, indexed              |
+| `cc_num`             | integer   | not null, indexed, unique      |
 | `cardholder`         | string    | not null                       |
 | `expiration`         | integer   | not null                       |
 | `security_code`      | integer   | not null                       |
@@ -45,21 +45,24 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ index on cc_num
-+ `user_id` references `users`
++ index on `cc_num, unique: true`
 + index on `user_id`
++ `user_id` references `users`
 
 ## `transactions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `transaction_amt`    | integer   | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
 | `project_id`         | integer   | not null, indexed, foreign key |
 | `payment_info_id`    | integer   | not null, indexed, foreign key |
-| `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ index on `user_id`
++ index on `project_id`
++ index on `payment_info_id`
 + `user_id` references `users`
 + `project_id` references `projects`
 + `payment_info_id` references `payment_info`
