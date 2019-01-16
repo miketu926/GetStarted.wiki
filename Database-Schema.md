@@ -17,17 +17,18 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null, indexed              |
+| `project`            | string    | not null, indexed              |
 | `description`        | string    | not null                       |
 | `category`           | string    | not null                       |
 | `location`           | string    | not null                       |
 | `goal_amt`           | integer   | not null                       |
-| `current_amt`        | integer   | not null                       |
+| `funded_amt`         | integer   | not null                       |
 | `duration_days`      | integer   | not null                       |
-| `email`              | string    | not null, indexed, foreign key |
+| `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `email` references `users`
-+ index on `email`
-+ index on name
++ index on project
++ `user_id` references `users`
++ index on `user_id`
+
