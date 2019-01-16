@@ -7,7 +7,7 @@ GetStarted, a Kickstarter clone, is a platform that allows users to fundraise pr
 ### 3. New account creation, login, and guest/demo login
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating projects and backing projects)
+  + Users can't use certain features without logging in (backing projects)
 
 ### 4. New project creation
   + Users can add a project image (insert locally or url)
