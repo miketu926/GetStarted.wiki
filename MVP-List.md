@@ -17,10 +17,11 @@ GetStarted, a Kickstarter clone, is a platform that allows users to fundraise pr
 ### 5. Categories of projects
   + Users can view projects by categories
 
-### 6. Searching
-  + Users can search by categories
-  + Users can search by location
-  + Users can search by funding goal % (least funded, most funded)
+### 6. Search/Explore
+  + Users can search by project name
+  + Users can explore by categories
+  + Users can explore by location
+  + Users can explore by funding goal % (least funded, most funded)
 
 ### 7. Backing projects
   + Users can back projects according to reward tiers
