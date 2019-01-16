@@ -32,3 +32,19 @@
 + `user_id` references `users`
 + index on `user_id`
 
+## `payment_info`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `cc_num`             | integer   | not null, indexed              |
+| `cardholder`         | string    | not null                       |
+| `expiration`         | integer   | not null                       |
+| `security_code`      | integer   | not null                       |
+| `zip`                | integer   | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ index on cc_num
++ `user_id` references `users`
++ index on `user_id`
