@@ -32,23 +32,6 @@
 + index on `user_id`
 + `user_id` references `users`
 
-## `payment_info`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `cc_num`             | integer   | not null, indexed, unique      |
-| `cardholder`         | string    | not null                       |
-| `expiration`         | integer   | not null                       |
-| `security_code`      | integer   | not null                       |
-| `zip`                | integer   | not null                       |
-| `user_id`            | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ index on `cc_num, unique: true`
-+ index on `user_id`
-+ `user_id` references `users`
-
 ## `transactions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -66,3 +49,20 @@
 + `user_id` references `users`
 + `project_id` references `projects`
 + `payment_info_id` references `payment_info`
+
+## `payment_info` - BONUS
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `cc_num`             | integer   | not null, indexed, unique      |
+| `cardholder`         | string    | not null                       |
+| `expiration`         | integer   | not null                       |
+| `security_code`      | integer   | not null                       |
+| `zip`                | integer   | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ index on `cc_num, unique: true`
++ index on `user_id`
++ `user_id` references `users`
