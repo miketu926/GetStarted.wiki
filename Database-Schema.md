@@ -5,6 +5,7 @@
 | `email`           | string    | not null, indexed, unique |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
+| `profile_picture` | string    |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -21,6 +22,7 @@
 | `description`        | string    | not null                       |
 | `category`           | string    | not null                       |
 | `location`           | string    | not null                       |
+| `project_picture`    | string    |                                |
 | `goal_amt`           | integer   | not null                       |
 | `funded_amt`         | integer   | not null                       |
 | `duration_days`      | integer   | not null                       |
