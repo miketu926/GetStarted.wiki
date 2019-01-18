@@ -25,4 +25,5 @@ GetStarted, a Kickstarter clone, is a platform that allows users to fundraise pr
 
 ### 7. Backing projects
   + Users can back projects according to reward tiers
-  + Users can pledge to a project via a form of payment
+  + Users can pledge to a project
+  + Users can pledge to a project via a form of payment (bonus)
