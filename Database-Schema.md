@@ -13,6 +13,9 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ `user_id` has many `projects`
++ `user_id` has many `transactions`
++ `user_id` has many `payment_infos`
   
 ## `projects`
 | column name          | data type | details                        |
@@ -32,8 +35,8 @@
 
 + index on `project, unique: true`
 + index on `user_id`
-+ `user_id` references `users`
-+ `user_id` has many `projects`
++ `user_id` belongs to `users`
++ `project_id` has many `transactions`
 
 ## `transactions`
 | column name          | data type | details                        |
@@ -49,12 +52,9 @@
 + index on `user_id`
 + index on `project_id`
 + index on `payment_info_id`
-+ `user_id` references `users`
-+ `user_id` has many transactions
-+ `project_id` references `projects`
-+ `project_id` has many `transactions`
-+ `payment_info_id` references `payment_info`
-+ `payment_info_id` has one `transaction`
++ `user_id` belongs to `users`
++ `project_id` belongs to `projects`
++ `payment_info_id` belongs to `payment_info`
 
 ## `payment_info` - BONUS
 | column name          | data type | details                        |
@@ -71,5 +71,5 @@
 
 + index on `cc_num, unique: true`
 + index on `user_id`
-+ `user_id` references `users`
-+ `user_id` has many `payment_infos`
++ `user_id` belongs to `users`
++ `payment_info_id` has many `transactions`
