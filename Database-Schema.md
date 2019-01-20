@@ -33,6 +33,7 @@
 + index on `project, unique: true`
 + index on `user_id`
 + `user_id` references `users`
++ `user_id` has many projects
 
 ## `transactions`
 | column name          | data type | details                        |
@@ -49,8 +50,11 @@
 + index on `project_id`
 + index on `payment_info_id`
 + `user_id` references `users`
++ `user_id` has many transactions
 + `project_id` references `projects`
++ `project_id` has many transactions
 + `payment_info_id` references `payment_info`
++ `payment_info_id` has one transaction
 
 ## `payment_info` - BONUS
 | column name          | data type | details                        |
@@ -68,3 +72,4 @@
 + index on `cc_num, unique: true`
 + index on `user_id`
 + `user_id` references `users`
++ `user_id` has many payment_infos
