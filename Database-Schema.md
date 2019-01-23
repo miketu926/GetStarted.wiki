@@ -38,6 +38,17 @@
 + `user_id` belongs to `users`
 + `project_id` has many `transactions`
 
+## `tiers`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `project_id`         | integer   | not null,                      |
+| `amount`             | integer   | not null,                      |
+| `description`        | string    | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
+
 ## `transactions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
