@@ -1,6 +1,17 @@
 # Sample State
 
 ```js
+// OVERVIEW
+  {
+    entities:
+      projects:
+      users:
+    ui:
+    errors:
+    session:
+  }
+// END OVERVIEW
+
 {
   entities: {
     projects: {
