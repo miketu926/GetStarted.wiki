@@ -89,7 +89,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username and/or password"],
+    login: ["Your username and/or password do not match"],
+    createUser: ["This email already exists"],
     projectName: ["Project name cannot be blank"],
     projectDescription: ["Project description cannot be blank"],
     projectCategory: ["Project category cannot be blank"],
