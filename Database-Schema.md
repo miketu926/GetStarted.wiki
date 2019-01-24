@@ -37,6 +37,7 @@
 + index on `user_id`
 + `user_id` belongs to `users`
 + `project_id` has many `transactions`
++ `project_id` has many `tiers`
 
 ## `tiers`
 | column name          | data type | details                        |
@@ -48,6 +49,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
++ index on `project_id`
++ `project_id` belongs to `projects`
 
 ## `transactions`
 | column name          | data type | details                        |
