@@ -67,20 +67,20 @@
     users: {
       2: {
         id: 2,
-        firstName: "steve",
-        lastName: "jobs",
+        email: "steve@getsatarted.com",
+        name: "steve",
         profileImgUrl: "https://bit.ly/2su6ig9",
       },
       3: {
         id: 3,
-        firstName: "johnson",
-        lastName: "wu",
+        email: "johnson@getsatarted.com",
+        name: "johnson",
         profileImgUrl: "https://bit.ly/2su6ig9",
       },
       4: {
         id: 4,
-        firstName: "mike",
-        lastName: "tu",
+        email: "mike@getsatarted.com",
+        name: "mike",
         profileImgUrl: "https://bit.ly/2su6ig9",
       }
     }
